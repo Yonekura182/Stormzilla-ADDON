@@ -5,7 +5,7 @@
 
 An addon for **Stormworks: Build and Rescue** that brings a giant kaiju to your world. It walks around, hunts vehicles, stomps them, and fires a heat ray.
 
-This repository contains the addon (Lua script and vehicles). The model, sounds and components are in the **Stormzilla mod** on the Steam Workshop, and you need both.
+The addon (Lua script and vehicles) is in [Releases](../../releases). The model, sounds and components are in the **Stormzilla mod** on the Steam Workshop, and you need both.
 
 [日本語の説明はこちら](#日本語)
 
@@ -19,13 +19,13 @@ This repository contains the addon (Lua script and vehicles). The model, sounds 
 
 ## Installation
 
-Install video: <video link>
+Install video: VIDEO_URL
 
 1. Subscribe to the Stormzilla mod on the Workshop.
 2. Download the zip from the [Releases](../../releases) page.
    Don't use "Code > Download ZIP". It adds an extra folder level and the game won't find the addon.
 3. Press `Windows key + R`, paste `%APPDATA%\Stormworks\data` and press Enter.
-4. Put the `Crocmove` folder inside the `missions` folder there. If there is no `missions` folder, create one.
+4. Extract the zip there. It contains a `missions` folder, so it works whether or not you already have one.
    It should end up as:
    ```
    %APPDATA%\Stormworks\data\missions\Crocmove\playlist.xml
@@ -67,7 +67,7 @@ Type `?godzilla <command>` in chat. Defaults are in ( ). `?godzilla` alone shows
 
 ## Troubleshooting
 
-- **No `missions` folder**: it only exists if you've made an addon before. Create it in `%APPDATA%\Stormworks\data`.
+- **No `missions` folder**: it only exists if you've made an addon before. Extracting the release zip into `%APPDATA%\Stormworks\data` creates it.
 - **The addon isn't in the list**: check the Saved tab, and check the path above (not `Crocmove\Crocmove`).
 - **Nothing happens when I type `?godzilla`**: addons can only be added to a new world, not an existing save. In multiplayer, the host needs the addon.
 - **"spawn failed"**: the Industrial Frontier DLC is required.
@@ -90,7 +90,7 @@ The Workshop does not accept addons that contain modded parts. If Geometa starts
 
 Stormworks: Build and Rescue に巨大怪獣を出現させるアドオンです。歩き回り、乗り物を追いかけ、踏み潰し、熱線を吐きます。
 
-このリポジトリにはアドオン(Luaスクリプトと車両)が入っています。モデル・音声・パーツは Steam ワークショップの **Stormzilla MOD** に入っているので、両方が必要です。
+アドオン(Luaスクリプトと車両)は [Releases](../../releases) にあります。モデル・音声・パーツは Steam ワークショップの **Stormzilla MOD** に入っているので、両方が必要です。
 
 ### 必要なもの
 
@@ -100,13 +100,13 @@ Stormworks: Build and Rescue に巨大怪獣を出現させるアドオンです
 
 ### 導入方法
 
-導入動画: <video link>
+導入動画: VIDEO_URL
 
 1. ワークショップでStormzilla MODをサブスクライブする
 2. [Releases](../../releases) ページからzipをダウンロードする
    「Code > Download ZIP」は使わないでください。フォルダが一段増えて、ゲームが読み込めなくなります
 3. Windowsキー+Rを押して `%APPDATA%\Stormworks\data` を貼り付け、Enterで開く
-4. そこにある `missions` フォルダに `Crocmove` フォルダを入れる。`missions` がなければ作成する
+4. そこにzipを展開する。zipの中に `missions` フォルダが入っているので、元々 `missions` があってもなくても大丈夫です
    最終的に次の形になるようにしてください:
    ```
    %APPDATA%\Stormworks\data\missions\Crocmove\playlist.xml
@@ -122,7 +122,7 @@ Stormworks: Build and Rescue に巨大怪獣を出現させるアドオンです
 
 ### トラブルシューティング
 
-- **`missions` フォルダがない**: アドオンを作ったことがない場合は存在しません。`%APPDATA%\Stormworks\data` に作成してください
+- **`missions` フォルダがない**: アドオンを作ったことがない場合は存在しません。Releasesのzipを `%APPDATA%\Stormworks\data` に展開すれば作られます
 - **アドオンが一覧に出ない**: Savedタブを確認し、上の配置になっているか確認してください(`Crocmove\Crocmove` になっていないか)
 - **`?godzilla` が反応しない**: アドオンは新しく作るワールドにしか追加できません。マルチプレイではホスト側にアドオンが必要です
 - **「spawn failed」と出る**: Industrial Frontier DLCが必要です
