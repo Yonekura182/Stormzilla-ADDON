@@ -19,7 +19,7 @@ The addon (Lua script and vehicles) is in [Releases](../../releases). The model,
 
 ## Installation
 
-Install video: [VIDEO_URL](https://www.youtube.com/watch?v=qLbGU1BwetY)
+Install video: https://www.youtube.com/watch?v=qLbGU1BwetY
 
 1. Subscribe to the Stormzilla mod on the Workshop.
 2. Download the zip from the [Releases](../../releases) page.
@@ -100,7 +100,7 @@ Stormworks: Build and Rescue に巨大怪獣を出現させるアドオンです
 
 ### 導入方法
 
-導入動画: [VIDEO_URL](https://www.youtube.com/watch?v=qLbGU1BwetY)
+導入動画: https://www.youtube.com/watch?v=qLbGU1BwetY
 
 1. ワークショップでStormzilla MODをサブスクライブする
 2. [Releases](../../releases) ページからzipをダウンロードする
